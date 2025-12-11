@@ -1,0 +1,14 @@
+plans:
+- find a way to make quiz video.
+
+first attemp was just do it with  math and done x2
+ thing  could not work as i though i would. 
+
+could not work due to data TYPE AND ALL STUFF. 
+
+first i need to make the image into pixelated one.
+which what pixaeling do in converts images into pixelated version.
+ by just executing like ($python pixeling pic.jpg)
+
+now i need to learn how to put animation frame on top. 
+
